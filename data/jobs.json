@@ -1,0 +1,19 @@
+{
+  "jobs": [
+    {"job_id": 1, "title": "Developer", "department": "IT", "level": "Senior"},
+    {"job_id": 2, "title": "HR", "department": "Human Resources", "level": "Junior"},
+    {"job_id": 3, "title": "Manager", "department": "IT", "level": ""},
+    {"job_id": 4, "title": "Designer", "department": "Design", "level": null},
+    {"job_id": 5, "title": "Analyst", "department": "", "level": "Mid"},
+    {"job_id": 6, "title": "Tester", "department": "QA", "level": "Junior"},
+    {"job_id": 7, "title": "", "department": "Marketing", "level": "Senior"},
+    {"job_id": 8, "title": "Intern", "department": "IT", "level": "Intern"},
+    {"job_id": 9, "title": "Lead Developer", "department": "IT", "level": "Lead"},
+    {"job_id": 10, "title": "Support", "department": "Customer Service", "level": "Junior"},
+    {"job_id": 11, "title": "Consultant", "department": "Business", "level": null},
+    {"job_id": 12, "title": "Coordinator", "department": "", "level": "Mid"},
+    {"job_id": 13, "title": "Engineer", "department": "IT", "level": "Mid"},
+    {"job_id": 14, "title": "Admin", "department": "HR", "level": "Senior"},
+    {"job_id": 15, "title": "Director", "department": "Management", "level": ""}
+  ]
+}

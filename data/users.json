@@ -1,0 +1,19 @@
+{
+  "users": [
+    {"id": 1, "name": "Marko", "age": 28, "salary": 1200, "email": "marko@example.com", "job": "Developer", "company_id": 1},
+    {"id": 2, "name": "Ana", "age": null, "salary": "900", "email": "ana_at_example.com", "job": "HR", "company_id": 2},
+    {"id": 3, "name": "", "age": 35, "salary": 1500, "email": "ivan@example.com", "job": "Manager", "company_id": 1},
+    {"id": 4, "name": "Jovana", "age": 0, "salary": 0, "email": "jovana@example", "job": "Designer", "company_id": 3},
+    {"id": 5, "name": "Petar", "age": 45, "salary": "abc", "email": "petar@example.com", "job": "", "company_id": null},
+    {"id": 6, "name": "Maja", "age": 30, "salary": 1300, "email": "", "job": "Analyst", "company_id": 2},
+    {"id": 7, "name": "Stefan", "age": "Twenty-five", "salary": 1100, "email": "stefan@example.com", "job": "Developer", "company_id": 1},
+    {"id": 8, "name": "Lena", "age": 29, "salary": 1000, "email": "lena@example.com", "job": "Designer", "company_id": 3},
+    {"id": 9, "name": "Filip", "age": 32, "salary": null, "email": "filip@", "job": "Tester", "company_id": 1},
+    {"id": 10, "name": "Tanja", "age": 27, "salary": 900, "email": "tanja@example.com", "job": "HR", "company_id": 2},
+    {"id": 11, "name": "Nikola", "age": 38, "salary": 1400, "email": "nikola@example.com", "job": "Developer", "company_id": 1},
+    {"id": 12, "name": "Sanja", "age": null, "salary": 1200, "email": "sanja@example.com", "job": "Designer", "company_id": 3},
+    {"id": 13, "name": "Aleksandar", "age": 33, "salary": "NaN", "email": "aleks@example.com", "job": "Analyst", "company_id": 2},
+    {"id": 14, "name": "Ivana", "age": 26, "salary": 950, "email": "ivana@example", "job": "HR", "company_id": 2},
+    {"id": 15, "name": "Milan", "age": "thirty", "salary": 1250, "email": "milan@example.com", "job": "Manager", "company_id": 1}
+  ]
+}

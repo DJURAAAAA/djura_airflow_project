@@ -1,0 +1,19 @@
+{
+  "companies": [
+    {"company_id": 1, "name": "TechSolutions", "location": "Belgrade", "industry": "IT"},
+    {"company_id": 2, "name": "HRExperts", "location": "", "industry": "Human Resources"},
+    {"company_id": 3, "name": "DesignLab", "location": "Novi Sad", "industry": ""},
+    {"company_id": 4, "name": "", "location": "Subotica", "industry": "Marketing"},
+    {"company_id": 5, "name": "BizConsult", "location": null, "industry": "Business"},
+    {"company_id": 6, "name": "WebWorks", "location": "Nis", "industry": "IT"},
+    {"company_id": 7, "name": "SoftServe", "location": "Belgrade", "industry": "IT"},
+    {"company_id": 8, "name": "DesignPro", "location": "Novi Sad", "industry": "Design"},
+    {"company_id": 9, "name": "TechCorp", "location": "", "industry": "IT"},
+    {"company_id": 10, "name": "PeopleFirst", "location": "Belgrade", "industry": "HR"},
+    {"company_id": 11, "name": "", "location": "Nis", "industry": "IT"},
+    {"company_id": 12, "name": "MarketGenius", "location": null, "industry": "Marketing"},
+    {"company_id": 13, "name": "DataAnalytics", "location": "Belgrade", "industry": ""},
+    {"company_id": 14, "name": "TechMasters", "location": "Novi Sad", "industry": "IT"},
+    {"company_id": 15, "name": "CreativeHub", "location": "Subotica", "industry": "Design"}
+  ]
+}
